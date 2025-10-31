@@ -1,0 +1,10 @@
+# Ignora a pasta do ambiente virtual
+.venv/
+venv/
+
+# Ignora caches do Python
+__pycache__/
+*.pyc
+
+# Ignora caches do Jupyter
+.ipynb_checkpoints/

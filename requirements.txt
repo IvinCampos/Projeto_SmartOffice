@@ -1,0 +1,4 @@
+# Dependências mínimas para rodar o simulador e o notebook
+pandas
+numpy
+jupyter
